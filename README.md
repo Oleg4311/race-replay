@@ -53,7 +53,7 @@ npm run e2e          # сценарии в браузере (Playwright, Chromiu
 
 ## Лицензия
 
-MIT · Сделано с помощью Claude
+MIT
 
 ## English
 
